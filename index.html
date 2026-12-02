@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1.9.4/css/academicons.min.css">
 <style>
-/* Layout: single 860px column. Header (monogram + bio + links) → Publications (flat cards: title, authors, venue, problem→idea→result summary, links) → Education/Awards two-up timeline. */
+/* Layout: single 860px column. Header (monogram + bio + links) → Publications (flat cards: title, authors, venue, problem→idea→result summary, links) → Education / Awards / Professional Service / Teaching, each a full-width timeline. */
 :root{
   --bg:#f3f4f6; --surface:#ffffff; --surface-rule:#e3e6ea; --fg:#1c2026; --muted:#5d6672; --rule:#dde1e6;
   --accent:#8b1e2d; --accent-rule:#e2c2c7;
@@ -106,9 +106,6 @@ section{display:flex;flex-direction:column;gap:20px}
 .nowrap{white-space:nowrap}
 
 /* Timeline blocks */
-.two{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:40px 48px}
-.two > section{min-width:0}
-.two > .col-r{grid-column:2;grid-row:1 / span 2}
 .tl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .tl li{display:grid;grid-template-columns:96px 1fr;gap:14px}
 .tl .yr{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);padding-top:3px;font-variant-numeric:tabular-nums}
@@ -126,8 +123,6 @@ footer{color:var(--muted);font-size:.8rem;border-top:1px solid var(--rule);paddi
   .links{align-items:flex-start;gap:8px}
   h1{font-size:1.75rem}
   .paper{padding:14px}
-  .two{grid-template-columns:1fr}
-  .two > .col-r{grid-column:auto;grid-row:auto}
   .news li{grid-template-columns:72px 1fr;gap:12px}
   .tl li{grid-template-columns:84px 1fr}
 }
@@ -207,38 +202,35 @@ footer{color:var(--muted);font-size:.8rem;border-top:1px solid var(--rule);paddi
 </section>
 
 <!-- ───────── Background ───────── -->
-<div class="two">
-  <section aria-labelledby="h-edu">
-    <div class="sec-h"><h2 id="h-edu">Education</h2></div>
-    <ul class="tl">
-      <li><span class="yr">2021.09 –</span><span class="what"><b>UNIST</b>, Ulsan, Korea<small>Combined M.S./Ph.D., Graduate School of Artificial Intelligence</small></span></li>
-      <li><span class="yr">2015 – 2021</span><span class="what"><b>Chung-Ang University</b>, Seoul, Korea<small>B.S., Department of Integrative Engineering</small></span></li>
-    </ul>
-  </section>
+<section aria-labelledby="h-edu">
+  <div class="sec-h"><h2 id="h-edu">Education</h2></div>
+  <ul class="tl">
+    <li><span class="yr">2021.09 –</span><span class="what"><b>UNIST</b>, Ulsan, Korea<small>Combined M.S./Ph.D., Graduate School of Artificial Intelligence</small></span></li>
+    <li><span class="yr">2015 – 2021</span><span class="what"><b>Chung-Ang University</b>, Seoul, Korea<small>B.S., Department of Integrative Engineering</small></span></li>
+  </ul>
+</section>
 
-  <section aria-labelledby="h-awards" class="col-r">
-    <div class="sec-h"><h2 id="h-awards">Awards</h2></div>
-    <ul class="tl">
-      <li><span class="yr">2015 – 2021</span><span class="what"><b>Da Vinci Scholarship V</b><small>Full tuition for all semesters, awarded for admission with highest distinction</small></span></li>
-      <li><span class="yr">2020 Fall</span><span class="what"><b>Academic Excellence Scholarship</b></span></li>
-    </ul>
-  </section>
+<section aria-labelledby="h-awards">
+  <div class="sec-h"><h2 id="h-awards">Awards</h2></div>
+  <ul class="tl">
+    <li><span class="yr">2015 – 2021</span><span class="what"><b>Da Vinci Scholarship V</b><small>Full tuition for all semesters, awarded for admission with highest distinction</small></span></li>
+    <li><span class="yr">2020 Fall</span><span class="what"><b>Academic Excellence Scholarship</b></span></li>
+  </ul>
+</section>
 
-  <section aria-labelledby="h-teach">
-    <div class="sec-h"><h2 id="h-teach">Teaching</h2></div>
-    <ul class="tl">
-      <li><span class="yr">2024 Spring</span><span class="what">TA, <b>AI Toolkits</b></span></li>
-      <li><span class="yr">2022 Fall</span><span class="what">TA, <b>Optimizations for AI Systems</b></span></li>
-      <li><span class="yr">2021 Fall</span><span class="what">TA, <b>Computer Architecture</b></span></li>
-    </ul>
-  </section>
-</div>
-
-<!-- ───────── Professional Service ───────── -->
 <section aria-labelledby="h-service">
   <div class="sec-h"><h2 id="h-service">Professional Service</h2></div>
   <ul class="tl">
     <li><span class="yr">2026</span><span class="what">Reviewer, <b>ACM Transactions on Computer Systems (TOCS)</b></span></li>
+  </ul>
+</section>
+
+<section aria-labelledby="h-teach">
+  <div class="sec-h"><h2 id="h-teach">Teaching</h2></div>
+  <ul class="tl">
+    <li><span class="yr">2024 Spring</span><span class="what">TA, <b>AI Toolkits</b></span></li>
+    <li><span class="yr">2022 Fall</span><span class="what">TA, <b>Optimizations for AI Systems</b></span></li>
+    <li><span class="yr">2021 Fall</span><span class="what">TA, <b>Computer Architecture</b></span></li>
   </ul>
 </section>
 
