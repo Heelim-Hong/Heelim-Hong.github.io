@@ -107,8 +107,8 @@ section{display:flex;flex-direction:column;gap:20px}
 
 /* Timeline blocks */
 .tl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.tl li{display:grid;grid-template-columns:96px 1fr;gap:14px}
-.tl .yr{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);padding-top:3px;font-variant-numeric:tabular-nums}
+.tl li{display:grid;grid-template-columns:1fr auto;gap:24px}
+.tl .yr{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);padding-top:3px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .tl .what{min-width:0;font-size:.94rem;line-height:1.5}
 .tl .what b{font-weight:600}
 .tl .what small{display:block;color:var(--muted);font-size:.86rem}
@@ -124,7 +124,7 @@ footer{color:var(--muted);font-size:.8rem;border-top:1px solid var(--rule);paddi
   h1{font-size:1.75rem}
   .paper{padding:14px}
   .news li{grid-template-columns:72px 1fr;gap:12px}
-  .tl li{grid-template-columns:84px 1fr}
+  .tl li{gap:14px}
 }
 @media (prefers-reduced-motion:reduce){a{transition:none}}
 </style>
@@ -205,33 +205,33 @@ footer{color:var(--muted);font-size:.8rem;border-top:1px solid var(--rule);paddi
 <section aria-labelledby="h-edu">
   <div class="sec-h"><h2 id="h-edu">Education</h2></div>
   <ul class="tl">
-    <li><span class="yr">2021.09 –</span><span class="what"><b>UNIST</b>, Ulsan, Korea<small>Combined M.S./Ph.D., Graduate School of Artificial Intelligence</small></span></li>
-    <li><span class="yr">2015 – 2021</span><span class="what"><b>Chung-Ang University</b>, Seoul, Korea<small>B.S., Department of Integrative Engineering</small></span></li>
+    <li><span class="what"><b>UNIST</b>, Ulsan, Korea<small>Combined M.S./Ph.D., Graduate School of Artificial Intelligence</small></span><span class="yr">2021.09 –</span></li>
+    <li><span class="what"><b>Chung-Ang University</b>, Seoul, Korea<small>B.S., Department of Integrative Engineering</small></span><span class="yr">2015 – 2021</span></li>
   </ul>
 </section>
 
 <section aria-labelledby="h-awards">
   <div class="sec-h"><h2 id="h-awards">Awards</h2></div>
   <ul class="tl">
-    <li><span class="yr">2015 – 2021</span><span class="what"><b>Da Vinci Scholarship V</b><small>Full tuition for all semesters, awarded for admission with highest distinction</small></span></li>
-    <li><span class="yr">2020 Fall</span><span class="what"><b>Academic Excellence Scholarship</b></span></li>
+    <li><span class="what"><b>Da Vinci Scholarship V</b><small>Full tuition for all semesters, awarded for admission with highest distinction</small></span><span class="yr">2015 – 2021</span></li>
+    <li><span class="what"><b>Academic Excellence Scholarship</b></span><span class="yr">2020 Fall</span></li>
   </ul>
 </section>
 
 <section aria-labelledby="h-service">
   <div class="sec-h"><h2 id="h-service">Professional Service</h2></div>
   <ul class="tl">
-    <li><span class="yr">2026</span><span class="what">Reviewer, <b>ACM Transactions on Computer Systems (TOCS)</b></span></li>
-    <li><span class="yr">2026</span><span class="what">Reviewer, <b>IEEE Transactions on Computers (TC)</b></span></li>
+    <li><span class="what">Reviewer, <b>ACM Transactions on Computer Systems (TOCS)</b></span><span class="yr">2026</span></li>
+    <li><span class="what">Reviewer, <b>IEEE Transactions on Computers (TC)</b></span><span class="yr">2026</span></li>
   </ul>
 </section>
 
 <section aria-labelledby="h-teach">
   <div class="sec-h"><h2 id="h-teach">Teaching</h2></div>
   <ul class="tl">
-    <li><span class="yr">2024 Spring</span><span class="what">TA, <b>AI Toolkits</b></span></li>
-    <li><span class="yr">2022 Fall</span><span class="what">TA, <b>Optimizations for AI Systems</b></span></li>
-    <li><span class="yr">2021 Fall</span><span class="what">TA, <b>Computer Architecture</b></span></li>
+    <li><span class="what">TA, <b>AI Toolkits</b></span><span class="yr">2024 Spring</span></li>
+    <li><span class="what">TA, <b>Optimizations for AI Systems</b></span><span class="yr">2022 Fall</span></li>
+    <li><span class="what">TA, <b>Computer Architecture</b></span><span class="yr">2021 Fall</span></li>
   </ul>
 </section>
 
